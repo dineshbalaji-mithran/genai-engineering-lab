@@ -12,3 +12,6 @@ __pycache__/
 
 # Private learning tracker
 PROGRESS.md
+
+# Editor settings
+.vscode/
