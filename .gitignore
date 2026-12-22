@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# Secrets (API keys)
+.env
+
+# Python cache files
+__pycache__/
+
+# Jupyter auto-save files
+.ipynb_checkpoints/
