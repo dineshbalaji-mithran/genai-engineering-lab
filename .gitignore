@@ -9,3 +9,6 @@ __pycache__/
 
 # Jupyter auto-save files
 .ipynb_checkpoints/
+
+# Private learning tracker
+PROGRESS.md
